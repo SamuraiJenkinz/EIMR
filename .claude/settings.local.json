@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir:*)",
+      "WebSearch",
+      "WebFetch(domain:openpyxl.readthedocs.io)",
+      "WebFetch(domain:duckdb.org)",
+      "WebFetch(domain:docs.trychroma.com)",
+      "Bash(python -m pip install:*)",
+      "Bash(python:*)",
+      "Bash(findstr:*)",
+      "Bash(timeout 120 python:*)",
+      "Bash(pip install:*)"
+    ]
+  }
+}
